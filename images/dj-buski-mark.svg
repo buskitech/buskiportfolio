@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">DJ Buski portfolio mark</title>
+  <desc id="desc">The letters DB inside a simple outlined circle.</desc>
+  <rect width="480" height="320" fill="white"/>
+  <circle cx="240" cy="160" r="112" fill="none" stroke="black" stroke-width="8"/>
+  <text x="240" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="92" font-weight="700" fill="black">DB</text>
+</svg>

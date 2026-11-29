@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Use this demonstration form to send DJ Buski a project enquiry.">
+  <meta name="author" content="DJ Buski">
+  <title>Project Enquiry</title>
+</head>
+<body>
+  <header>
+    <h1>Project Enquiry</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../services.html">Skills and Services</a></li>
+        <li><a href="../blog.html">Articles</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="form-intro-heading">
+      <h2 id="form-intro-heading">Tell me about your project</h2>
+      <p>Complete the fields below to practise using native HTML form controls.</p>
+    </section>
+
+    <form action="#" method="get">
+      <fieldset>
+        <legend>Your details</legend>
+
+        <p>
+          <label for="full-name">Full name</label><br>
+          <input type="text" id="full-name" name="full_name" autocomplete="name" minlength="2" maxlength="80" required>
+        </p>
+
+        <p>
+          <label for="email">Email address</label><br>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </p>
+
+        <p>
+          <label for="telephone">Telephone number</label><br>
+          <input type="tel" id="telephone" name="telephone" autocomplete="tel" pattern="[0-9+() -]{7,20}" title="Enter a telephone number using 7 to 20 digits or telephone symbols.">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Project details</legend>
+
+        <p>
+          <label for="project-type">What is your enquiry about?</label><br>
+          <select id="project-type" name="project_type" required>
+            <option value="">Choose a project type</option>
+            <option value="html-website">HTML website</option>
+            <option value="data-entry">Data entry</option>
+            <option value="dj-booking">DJ booking</option>
+            <option value="agriculture">Agriculture discussion</option>
+            <option value="other">Other</option>
+          </select>
+        </p>
+
+        <p>How would you prefer to be contacted?</p>
+        <p>
+          <input type="radio" id="reply-email" name="reply_method" value="email" required>
+          <label for="reply-email">Email</label>
+        </p>
+        <p>
+          <input type="radio" id="reply-phone" name="reply_method" value="phone">
+          <label for="reply-phone">Telephone</label>
+        </p>
+
+        <p>
+          <input type="checkbox" id="follow-up" name="follow_up" value="yes">
+          <label for="follow-up">I would like to receive a reply about this enquiry.</label>
+        </p>
+
+        <p>
+          <label for="project-message">Describe your project</label><br>
+          <textarea id="project-message" name="project_message" rows="7" cols="45" minlength="10" maxlength="1500" required></textarea>
+        </p>
+      </fieldset>
+
+      <p>
+        <button type="submit">Submit enquiry</button>
+        <button type="reset">Clear form</button>
+      </p>
+    </form>
+
+    <section aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading">Privacy reminder</h2>
+      <p>Do not enter passwords, bank details, private identification numbers or other confidential information into this practice form.</p>
+    </section>
+
+    <p><a href="../contact.html">Return to the contact page</a>.</p>
+  </main>
+
+  <footer>
+    <p><a href="../index.html">Home</a> | <a href="mailto:djbuski@gmail.com">Email DJ Buski</a></p>
+    <p><small>© 2026 DJ Buski.</small></p>
+  </footer>
+</body>
+</html>

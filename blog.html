@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Short notes from DJ Buski on learning HTML, practising technology and planning projects.">
+  <meta name="author" content="DJ Buski">
+  <title>Articles</title>
+</head>
+<body>
+  <header>
+    <h1>Learning Notes</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Skills and Services</a></li>
+        <li><a href="blog.html" aria-current="page">Articles</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="pages/application.html">Project Enquiry</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article id="semantic-html">
+      <header>
+        <h2>Why semantic HTML matters</h2>
+        <p><time datetime="2026-11-29">November 29, 2026</time> | HTML Foundations</p>
+      </header>
+      <p>HTML gives content its structure and meaning. A navigation area should use a <code>nav</code> element, the main page content should use <code>main</code>, and a related independent entry can use <code>article</code>.</p>
+      <p>Semantic elements help people and software understand how a page is organised. They also make the document easier to maintain.</p>
+      <p><a href="about.html#learning-heading">See my current learning topics</a>.</p>
+    </article>
+
+    <article id="practice">
+      <header>
+        <h2>Learning through practice</h2>
+        <p><time datetime="2026-11-29">November 29, 2026</time> | Study habits</p>
+      </header>
+      <p>Reading about a command or HTML element is useful, but practice shows whether I understand it. I prefer to work through a task, inspect the result, and correct mistakes before moving forward.</p>
+      <p>A small completed exercise gives me something concrete to review later.</p>
+    </article>
+
+    <section aria-labelledby="external-reading-heading">
+      <h2 id="external-reading-heading">Further reading</h2>
+      <p>The <a href="https://validator.w3.org/nu/" target="_blank" rel="noopener noreferrer">W3C Nu HTML Checker</a> can help identify markup problems in HTML documents.</p>
+      <p><a href="#semantic-html">Return to the semantic HTML note</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="index.html">Home</a> | <a href="mailto:djbuski@gmail.com">Email DJ Buski</a></p>
+    <p><small>© 2026 DJ Buski.</small></p>
+  </footer>
+</body>
+</html>
